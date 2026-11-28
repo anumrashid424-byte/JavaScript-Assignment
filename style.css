@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    padding:40px 20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.container > h1{
+    text-align:center;
+    color:white;
+    font-size:42px;
+    margin-bottom:35px;
+    letter-spacing:1px;
+}
+
+
+.card{
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+
+.card h2{
+    text-align:center;
+    color:#203a43;
+    margin-bottom:25px;
+}
+
+
+#count{
+    text-align:center;
+    font-size:80px;
+    font-weight:bold;
+    color:#0f766e;
+    margin:25px 0;
+}
+
+
+button{
+    border:none;
+    padding:13px 25px;
+    margin:8px;
+    border-radius:50px;
+    font-size:16px;
+    color:white;
+    cursor:pointer;
+    background:#0f766e;
+    transition:.3s;
+}
+
+
+button:hover{
+    transform:scale(1.08);
+    background:#134e4a;
+}
+
+
+#localData,
+#apiData{
+    margin-top:20px;
+}
+
+
+#localData p,
+#apiData p{
+
+    background:#f8fafc;
+    padding:18px;
+    margin:15px 0;
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    border-left:6px solid #0f766e;
+
+}
+
+
+@media(max-width:600px){
+
+    .container > h1{
+        font-size:30px;
+    }
+
+    button{
+        width:100%;
+        margin:6px 0;
+    }
+
+    #count{
+        font-size:60px;
+    }
+}

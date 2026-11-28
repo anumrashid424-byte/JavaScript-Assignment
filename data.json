@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Ali",
+    "course": "JavaScript"
+  },
+  {
+    "id": 2,
+    "name": "Anum",
+    "course": "Web Development"
+  },
+  {
+    "id": 3,
+    "name": "Sara",
+    "course": "Python"
+  },
+  {
+    "id": 4,
+    "name": "Ahmed",
+    "course": "Frontend Development"
+  },
+  {
+    "id": 5,
+    "name": "Fatima",
+    "course": "HTML & CSS"
+  }
+]
